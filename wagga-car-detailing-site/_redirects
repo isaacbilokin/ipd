@@ -1,0 +1,4 @@
+# Legacy URLs from the previous site
+/privacy-policy /privacy 301
+# TODO: the old site had a /blog ("Car care guides"). Add a 301 here for each old post URL,
+# e.g. /blog/how-to-wash-a-ceramic-coated-car /services/ceramic-coating 301
