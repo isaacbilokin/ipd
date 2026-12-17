@@ -264,7 +264,7 @@ def legal():
     page("/404", f"Page not found | {BRAND}", "Page not found.", nf)
 
 def static():
-    for src, dst in [("assets", "assets"), ("_headers", "_headers"), ("_redirects", "_redirects")]:
+    for src, dst in [("assets", "assets"), ("_headers", "_headers"), ("_redirects", "_redirects"), ("README.md", "README.md")]:
         s = os.path.join(HERE, "static", src)
         d = os.path.join(OUT, dst)
         if os.path.isdir(s): shutil.copytree(s, d, dirs_exist_ok=True)
