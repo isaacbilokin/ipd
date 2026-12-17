@@ -1,0 +1,3 @@
+# The old site was a single-page Next.js app; only "/" was ever indexed.
+# The registrar parking page used /lander. Send it home.
+/lander / 301
