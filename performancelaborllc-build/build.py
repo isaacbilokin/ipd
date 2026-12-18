@@ -161,6 +161,7 @@ def home():
 <section class="section"><div class="wrap">
  <div class="sec-head"><p class="eyebrow">What we do</p><h2>Labor for every stage of the job</h2></div>
  <div class="cards">{cards}</div>
+ <div class="note-box"><h3>Strip-out or full teardown?</h3><p>Our demolition crews handle non-structural work: kitchens, flooring, drywall and cleanouts. Knocking down a whole house is a different job. It needs engineering sign-off, permits, service disconnections and, in older homes, asbestos testing before anything comes down, so it belongs with a licensed demolition contractor. For a good picture of what that work involves, look at how a specialist handles <a href="https://housedemolitionnewcastle.com/">house demolition in Newcastle</a>: the CDC or DA approval, SafeWork notification, asbestos identified and priced up front, and the block cleared and levelled for the builder. Once the structure is gone, our laborers can handle the site cleanup, material sorting and prep for the next trade.</p></div>
 </div></section>
 
 <section class="section alt"><div class="wrap split">
