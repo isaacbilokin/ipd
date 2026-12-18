@@ -1,0 +1,10 @@
+# Common paths from typical old builder sites, sent to the closest new page
+/home / 301
+/about-us /about 301
+/contact-us /contact 301
+/services /#services 301
+/our-services /#services 301
+/testimonials /reviews 301
+/gallery /reviews 301
+/pet-turf /services/pet-turf-dog-runs 301
+/putting-greens /services/putting-greens 301
