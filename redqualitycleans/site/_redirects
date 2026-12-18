@@ -1,0 +1,13 @@
+# Old WordPress URLs (from the 2025 site) sent to the closest new page
+/about-us /about 301
+/about-us/ /about 301
+/our-services /#services 301
+/our-services/ /#services 301
+/contact-us /contact 301
+/contact-us/ /contact 301
+/faq/ /faq 301
+/reviews/ /reviews 301
+/locations /service-areas 301
+/locations/ /service-areas 301
+/privacy/ /privacy 301
+/home / 301

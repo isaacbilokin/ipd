@@ -1,0 +1,56 @@
+{
+  "brand": "Red Quality Cleans",
+  "domain": "www.redqualitycleans.com",
+  "tagline": "Eco-friendly house, move-out, post-construction and vacation rental cleaning in Miami and South Florida.",
+  "phone_display": "(786) 998-3085",
+  "phone_e164": "+17869983085",
+  "email": "info@redqualitycleans.com",
+  "lead_email": "info@redqualitycleans.com",
+  "base_city": "Miami",
+  "region": "FL",
+  "since": 2024,
+  "hours": {
+    "label": "Open 7 days, 9 am to 7 pm",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "09:00",
+    "closes": "19:00"
+  },
+  "rating": {
+    "value": 4.8,
+    "count": 48,
+    "source": "Google"
+  },
+  "payments": [
+    "Credit card",
+    "Apple Pay",
+    "Google Pay"
+  ],
+  "areas": [
+    "Miami",
+    "Miami Beach",
+    "Coral Gables",
+    "Doral",
+    "Brickell",
+    "Coconut Grove",
+    "Kendall",
+    "Pinecrest",
+    "South Miami",
+    "Miami Lakes",
+    "Hialeah",
+    "Aventura",
+    "North Miami",
+    "Key Biscayne",
+    "Homestead",
+    "Cutler Bay"
+  ],
+  "ga4_id": "",
+  "gbp_url": "https://maps.google.com/?cid=3653588365597401728"
+}
