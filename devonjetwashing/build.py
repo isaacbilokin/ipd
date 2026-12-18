@@ -64,7 +64,7 @@ SQUIG = ('<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true
 
 
 # Surface illustrations: each one is half grubby, half freshly washed, with a clean diagonal edge.
-def surface_art(kind, uid):
+def surface_art_svg(kind, uid="a"):
     stone = {"drive": "#5d5a55", "patio": "#d9c3a0", "blocks": "#b5603a", "deck": "#a8743f",
              "house": "#f1ebdf", "roof": "#8a5a44", "shop": "#cfc6b6"}[kind]
     line = {"drive": "#4a4743", "patio": "#b99f78", "blocks": "#8f4527", "deck": "#7d5328",
@@ -105,13 +105,28 @@ def surface_art(kind, uid):
                 pat += f'<rect x="{c*60+3}" y="{r*30+3}" width="54" height="24" fill="{stone}" stroke="{line}" stroke-width="1.5"/>'
         pat += '<rect x="20" y="40" width="200" height="22" fill="#A84D2A"/><rect x="20" y="62" width="200" height="10" fill="#E8B83F"/>'
     grime = "".join(f'<circle cx="{(i*41)%240}" cy="{(i*67)%300}" r="{2+(i%4)}" fill="#2f4a26" opacity=".55"/>' for i in range(70))
-    return f'''<svg class="surface-art" viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice">
 <defs><clipPath id="dirty-{uid}"><path d="M0 0 H150 L90 300 H0Z"/></clipPath></defs>
 <rect width="240" height="300" fill="{line}"/>{pat}
 <g clip-path="url(#dirty-{uid})"><rect width="240" height="300" fill="#4d6b2f" opacity=".42"/>{grime}</g>
 <path d="M150 0 L90 300" stroke="#fff" stroke-width="5" opacity=".85"/>
 <path d="M156 0 L96 300" stroke="#E8B83F" stroke-width="2" opacity=".9" stroke-dasharray="6 8"/>
 </svg>'''
+
+
+ART_KINDS = ["drive", "patio", "blocks", "deck", "house", "roof", "shop"]
+
+
+def surface_art(kind, uid=None):
+    return (f'<img class="surface-art" src="/assets/img/surface-{kind}.svg" alt="" width="240" height="300" '
+            f'loading="lazy" decoding="async">')
+
+
+def write_art():
+    os.makedirs(os.path.join(OUT, "assets", "img"), exist_ok=True)
+    for k in ART_KINDS:
+        with open(os.path.join(OUT, "assets", "img", f"surface-{k}.svg"), "w") as f:
+            f.write(surface_art_svg(k))
 
 
 def business_node():
@@ -796,6 +811,7 @@ def main():
                 continue
             p = os.path.join(OUT, item)
             shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
+    write_art()
     page_home()
     for s in SERVICES:
         page_service(s)
