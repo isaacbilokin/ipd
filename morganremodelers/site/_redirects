@@ -1,0 +1,10 @@
+# Likely paths from the old site, sent to the closest new page
+/about-us /about 301
+/contact-us /contact 301
+/services /#services 301
+/our-services /#services 301
+/kitchen-remodeling /services/kitchen-remodeling 301
+/bathroom-remodeling /services/bathroom-remodeling 301
+/home-additions /services/home-additions 301
+/concrete /services/concrete-patios 301
+/flooring /services/flooring-installation 301
