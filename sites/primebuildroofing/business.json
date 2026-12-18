@@ -1,0 +1,26 @@
+{
+  "name": "Prime Build Roofing & Construction",
+  "short": "Prime Build",
+  "domain": "https://primebuildroofingconstruction.com",
+  "phone_display": "0406 031 009",
+  "phone_e164": "+61406031009",
+  "email": "pk2871053@gmail.com",
+  "form_email": "pk2871053@gmail.com",
+  "base": "Sydney",
+  "state": "NSW",
+  "model": "service-area",
+  "area_text": "Sydney and surrounding areas",
+  "regions": ["Inner West", "Eastern Suburbs", "North Shore", "Northern Beaches", "Hills District", "Parramatta", "Western Sydney", "Canterbury-Bankstown", "St George", "Sutherland Shire", "South West Sydney", "Macarthur"],
+  "regions_todo": "Regions listed are a starting guess for 'Sydney and surrounding areas' (old site wording). Confirm with the owner.",
+  "hours": null,
+  "abn": null,
+  "licence": null,
+  "insurance": null,
+  "manager": "Parveen",
+  "manager_source": "Named in a customer review on the old site (Wayback, Jan 2025). Confirm before expanding the about page.",
+  "gbp": "https://www.google.com/maps/place/Prime+build+roofing+and+Construction/data=!4m2!3m1!1s0x61652870616d66a9:0xac5169c3c8245396",
+  "reviews": [
+    {"name": "Jane Lamming", "quote": "Extremely professional and technically skilled. They explain the problem and what needs to be done in a clear and comprehensive way. Highly recommended.", "source": "Old website testimonial (Wayback, Jan 2025)"}
+  ],
+  "ga4": "G-XXXXXXXXXX"
+}
