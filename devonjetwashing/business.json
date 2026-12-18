@@ -1,0 +1,101 @@
+{
+  "_note": "Single source of truth for business facts. Every null or TODO value must be replaced with real details before launch.",
+  "domain": "devonjetwashing.com",
+  "brand": "Devon Jet Washing",
+  "brand_short": "DJW",
+  "tagline": "Jet washing and soft washing across Exeter and Devon",
+  "phone_display": "07466 255095",
+  "phone_e164": "+447466255095",
+  "email": "devonjetwashing@outlook.com",
+  "lead_email": "devonjetwashing@outlook.com",
+  "ga4_id": "G-XXXXXXXXXX",
+  "base_town": "Exeter",
+  "county": "Devon",
+  "postcode_area": "EX",
+  "hours": {
+    "display": "Open 24 hours, 7 days",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "00:00",
+    "closes": "23:59"
+  },
+  "areas": [
+    "Exeter",
+    "Topsham",
+    "Exmouth",
+    "Budleigh Salterton",
+    "Sidmouth",
+    "Ottery St Mary",
+    "Honiton",
+    "Cranbrook",
+    "Cullompton",
+    "Tiverton",
+    "Crediton",
+    "Dawlish",
+    "Teignmouth",
+    "Newton Abbot"
+  ],
+  "exeter_areas": [
+    "Pennsylvania",
+    "Heavitree",
+    "St Thomas",
+    "Alphington",
+    "Pinhoe",
+    "Whipton",
+    "St Leonards",
+    "Exwick",
+    "Wonford",
+    "Newtown"
+  ],
+  "insured": null,
+  "people": {
+    "owner_first_name": "Zak",
+    "story": null
+  },
+  "reviews": [
+    {
+      "name": "Morgan Mcevoy",
+      "stars": 5,
+      "source": "Google",
+      "text": "Just had Zak and the Devon Jetwashing crew over to freshen up my place, and they absolutely nailed it! From getting a quote (which was super easy) to the finished job, they were top-notch. They showed up right on time, had all the gear, and their attention to detail blew me away. My driveway and patio look brand new!\n\nSeriously, I'd recommend them to anyone in Exeter or all over Devon. Huge thanks to Zak and the team for their fantastic work!"
+    },
+    {
+      "name": "charlie gregory",
+      "stars": 5,
+      "source": "Google",
+      "text": "Zak and the team at Devon Jetwashing did a fantastic job on our holiday let. They showed real attention to detail. Our outdoor spaces/driveway area looks brand new! I’ll be using these guys quarterly!"
+    }
+  ],
+  "gbp_url": "https://www.google.com/maps/place/Devon+Jet+Washing/@50.7378976,-3.496364,17z/data=!4m6!3m5!1s0x486da37d3f54a6c9:0x733a87baf6084833!8m2!3d50.7378976!4d-3.496364!16s%2Fg%2F11ldk9_fsy",
+  "facebook": null,
+  "company_number": null,
+  "_lead_email_note": "FormSubmit sends an Activate email to this inbox on the first submission. Zak must click it before leads arrive.",
+  "address": {
+    "street": "17 Excalibur Close",
+    "locality": "Exeter",
+    "postcode": "EX4 8LH",
+    "region": "Devon"
+  },
+  "_address_note": "Matches the Google Business Profile. If this is a home address Zak would rather not publish, set address to null and also hide it on the GBP (service-area business).",
+  "geo": {
+    "lat": 50.7378976,
+    "lng": -3.496364
+  },
+  "_hours_todo": "TODO: Google lists 24 hours. Confirm with Zak; realistic working hours may be better on both the site and GBP.",
+  "_people_todo": "TODO: a real photo of Zak and the van, and two or three true lines (how long he's been cleaning, where he grew up, why he started).",
+  "_insured_todo": "TODO: set to e.g. \"Fully insured\" only once confirmed.",
+  "rating": {
+    "value": "5.0",
+    "count": 2,
+    "source": "Google"
+  },
+  "gbp_review_url": "https://search.google.com/local/writereview?placeid=TODO",
+  "_facebook_todo": "TODO: Zak's Facebook page URL (the old site mentioned one)"
+}
