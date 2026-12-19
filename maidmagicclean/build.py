@@ -184,7 +184,7 @@ def local_business():
         "@context": "https://schema.org", "@type": "LocalBusiness",
         "additionalType": "https://www.wikidata.org/wiki/Q1371325",
         "@id": BASE + "/#business", "name": B["brand"], "url": BASE + "/",
-        "telephone": B["phone_e164"], "email": B["email"], "image": BASE + "/assets/img/og.png",
+        "telephone": B["phone_e164"], "email": B["email"], "image": BASE + "/assets/img/og.jpg",
         "logo": BASE + "/assets/img/favicon.svg", "priceRange": "$$",
         "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": B["hours_days"],
                                        "opens": B["opens"], "closes": B["closes"]}],
@@ -223,7 +223,7 @@ def page(path, title, desc, body, schema=None, crumbs=None, og_type="website"):
 <meta name="theme-color" content="#1E1440">
 <meta property="og:type" content="{og_type}"><meta property="og:site_name" content="{e(B["brand"])}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}/assets/img/og.png">
+<meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}/assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -530,7 +530,7 @@ def page_post(p):
         src = '<div class="sources"><h2>Sources</h2><ul>' + "".join(f'<li><a href="{u}" rel="noopener" target="_blank">{e(t)}</a></li>' for t, u in p["sources"]) + "</ul></div>"
     ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["desc"],
           "datePublished": p["date"], "dateModified": p["date"], "author": {"@type": "Organization", "name": B["brand"]},
-          "publisher": {"@id": BASE + "/#business"}, "mainEntityOfPage": f'{BASE}/blog/{p["slug"]}.html', "image": BASE + "/assets/img/og.png"}
+          "publisher": {"@id": BASE + "/#business"}, "mainEntityOfPage": f'{BASE}/blog/{p["slug"]}.html', "image": BASE + "/assets/img/og.jpg"}
     body = f'''<article class="sec post"><div class="wrap narrow prose">
 <p class="post-meta">{datetime.date.fromisoformat(p["date"]).strftime("%B %-d, %Y")} · {p["read"]} min read · By the Magic Clean Maids team</p>
 <h1>{e(p["title"])}</h1><p class="lede">{e(p["desc"])}</p>
