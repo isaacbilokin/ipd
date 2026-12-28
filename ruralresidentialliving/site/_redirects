@@ -1,0 +1,13 @@
+# Sections of the old guide, sent to the closest new page. Specific rules first.
+/introduction/glossary.html /glossary 301
+/introduction/* /about 301
+/weeds/* /guides/poisonous-garden-plants 301
+/saving_energy/* /guides/cut-power-bill-acreage 301
+/fencing/resource_downloads/DEC* /guides/dividing-fences-nsw 301
+/fencing/* /guides/wildlife-friendly-fencing 301
+/neighbours/* /guides/dividing-fences-nsw 301
+/bushfires/* /guides/bushfire-prep-acreage 301
+/legal_issues/* /guides/buying-rural-property-checklist 301
+/pests/* /guides 301
+/printer_friendly/printer16.pdf /guides/wildlife-friendly-fencing 301
+/printer_friendly/* /guides 301
